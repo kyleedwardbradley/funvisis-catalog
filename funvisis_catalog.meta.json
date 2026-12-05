@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2026-12-05T07:53:49Z",
-  "rows": 25014,
+  "generated_utc": "2026-12-05T20:34:27Z",
+  "rows": 25018,
   "time_range": {
     "min": "2003-01-01T02:55:36.700Z",
-    "max": "2026-12-05T05:55:32.7Z"
+    "max": "2026-12-05T17:33:46.6Z"
   },
   "by_author": {
     "FUNV": 19671,
-    "FUNVISIS": 5343
+    "FUNVISIS": 5347
   },
   "source": "https://github.com/kyleedwardbradley/funvisis-catalog"
 }
